@@ -3,7 +3,7 @@
 A responsive, static exhibit about video game history. Open [index.html](./index.html) in a browser, or serve this folder with any static web server. No JavaScript, remote fonts, trackers, or external images are required.
 
 ## Files
-
+hey
 - `index.html` — exhibit home and era selector
 - `arcade-origins.html` — 1971–1979
 - `console-revolution.html` — 1980–1993
