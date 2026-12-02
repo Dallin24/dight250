@@ -1,9 +1,9 @@
 /* Pixel / Signal — a static, responsive exhibit with CSS-built artwork. */
 :root {
   color-scheme: dark;
-  --bg: #0b0d12;
-  --surface: #11151d;
-  --surface-raised: #171c26;
+  --bg: #171C26;
+  --surface: #0E1017;
+  --surface-raised: #13161F;
   --line: #2a303b;
   --muted: #a7b0bd;
   --text: #f1f4f8;
