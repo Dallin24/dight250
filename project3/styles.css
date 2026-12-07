@@ -136,18 +136,41 @@ button:focus-visible {
 }
 
 .brand-mark {
+  position: relative;
   display: grid;
-  width: 35px;
-  height: 35px;
-  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
   border: 1px solid var(--accent);
-  border-radius: 7px;
+  border-radius: 11px;
   color: var(--accent);
-  font-size: 0.72rem;
-  letter-spacing: -0.08em;
 }
 
-.brand-mark span,
+.brand-mark__letter {
+  position: absolute;
+  color: var(--accent);
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1;
+  transform: translateY(-0.75px);
+}
+
+.brand-mark__letter--p {
+  top: 14%;
+  left: 11%;
+}
+
+.brand-mark__letter--slash {
+  top: 35%;
+  left: 35%;
+}
+
+.brand-mark__letter--s {
+  right: 11%;
+  bottom: 13%;
+}
+
 .brand-divider {
   color: var(--accent);
 }
@@ -1073,8 +1096,13 @@ p {
   }
 
   .brand-mark {
-    width: 31px;
-    height: 31px;
+    width: 40px;
+    height: 40px;
+    flex-basis: 40px;
+  }
+
+  .brand-mark__letter {
+    font-size: 0.85rem;
   }
 
   .primary-nav {
@@ -1192,6 +1220,10 @@ p {
 
   .timeline-card {
     padding: 1.15rem;
+  }
+
+  .timeline-figure--hardware img {
+    object-fit: contain;
   }
 
   .source-notes {
