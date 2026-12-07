@@ -11,12 +11,14 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 
-<body>
+<body class="era-page era-page--connected">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner"><a class="brand" href="index.html" aria-label="Pixel / Signal home"><span
-          class="brand-mark" aria-hidden="true">P<span>/</span>S</span><span>PIXEL <span class="brand-divider">/</span>
-          SIGNAL</span></a>
+            class="brand-mark" aria-hidden="true"><span class="brand-mark__letter brand-mark__letter--p">P</span><span
+              class="brand-mark__letter brand-mark__letter--slash">/</span><span
+              class="brand-mark__letter brand-mark__letter--s">S</span></span><span>PIXEL <span
+              class="brand-divider">/</span> SIGNAL</span></a>
       <nav class="primary-nav" aria-label="Main navigation"><a href="index.html">Exhibit</a><a href="index.html#eras"
           aria-current="location">Timeline</a></nav>
     </div>
@@ -42,10 +44,23 @@
         <div class="timeline-card">
           <p class="card-kicker">A NEW MEDIUM FOR BIGGER GAMES</p>
           <h2>PlayStation</h2>
-          <p>Sony’s PlayStation launched in Japan in 1994 and reached North America and Europe in 1995. This console stood out as one with greater storage, 3D graphics, and appeal to a mainstream lifestyle.<sup><a href="#source-1" id="note-1"
-                aria-label="Go to source 1">1</a></sup><sup><a href="#source-2" id="note-2"
+          <figure class="timeline-figure timeline-figure--hardware">
+            <img src="img/playstation-console.png"
+              alt="Original Sony PlayStation console with a DualShock controller and memory card" width="1100"
+              height="505" loading="lazy">
+            <figcaption>
+              PlayStation photo by Evan-Amos, via
+              <a href="https://commons.wikimedia.org/wiki/File:PSX-Console-wController.png">Wikimedia Commons</a>
+              (public domain).
+            </figcaption>
+          </figure>
+          <p>Sony’s PlayStation launched in Japan in 1994 and reached North America and Europe in 1995. This console
+            stood out as one with greater storage, 3D graphics, and appeal to a mainstream lifestyle.<sup><a
+                href="#source-1" id="note-1" aria-label="Go to source 1">1</a></sup><sup><a href="#source-2" id="note-2"
                 aria-label="Go to source 2">2</a></sup></p>
-          <p class="impact"><span>DID YOU KNOW?</span> Playstation was initially meant to be a CD add-on to the Nintendo NES before Nintendo backed out last minute. Sony continued the project anyway, which went on to sell over $100 million consoles worldwide. </p>
+          <p class="impact"><span>DID YOU KNOW?</span> Playstation was initially meant to be a CD add-on to the Nintendo
+            NES before Nintendo backed out last minute. Sony continued the project anyway, which went on to sell over
+            $100 million consoles worldwide. </p>
         </div>
       </article>
 
@@ -54,6 +69,15 @@
         <div class="timeline-card">
           <p class="card-kicker">IT'S-A ME! IN 3D</p>
           <h2>Super Mario 64</h2>
+          <figure class="timeline-figure timeline-figure--hardware">
+            <img src="img/nintendo-64-console.png" alt="Nintendo 64 console with a gray controller" width="1100"
+              height="592" loading="lazy">
+            <figcaption>
+              Nintendo 64 photo by Evan-Amos, via
+              <a href="https://commons.wikimedia.org/wiki/File:N64-Console-Set.png">Wikimedia Commons</a>
+              (public domain).
+            </figcaption>
+          </figure>
           <p>Launching with the Nintendo 64, <em>Super Mario 64</em> translated a familiar platform series into open 3D
             levels. Its analog stick let players vary movement speed and direction, while the camera became part of the
             challenge of reading a three-dimensional space.<sup><a href="#source-3" id="note-3"
@@ -101,6 +125,11 @@
       </article>
     </section>
 
+    <nav class="page-pagination shell" aria-label="Era navigation"><a class="page-direction"
+        href="console-revolution.html"><span>PREVIOUS ERA <span aria-hidden="true">←</span></span><strong>Play moves
+          home <span aria-hidden="true">↗</span></strong></a><a class="page-direction page-direction--next"
+        href="streaming-esports.html"><span>NEXT ERA <span aria-hidden="true">→</span></span><strong>Always on <span
+            aria-hidden="true">↗</span></strong></a></nav>
 
     <section class="source-notes shell" aria-labelledby="sources-title">
       <div class="sources-heading">
@@ -129,7 +158,7 @@
   <footer class="site-footer">
     <div class="footer-inner shell">
       <p class="footer-brand">PIXEL <span>/</span> SIGNAL <span class="footer-copyright">— Project 3 exhibit</span></p>
-      <p>Visuals are built with CSS; no external images are loaded.</p>
+      <p>Image credits and licenses appear with each Wikimedia Commons image.</p>
     </div>
   </footer>
 </body>
