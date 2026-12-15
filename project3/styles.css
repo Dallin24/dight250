@@ -13,9 +13,16 @@
   --cyan: #70e6ef;
   --accent: var(--lime);
   --accent-rgb: 195 246 106;
-  --mono: "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --mono: "oxanium";
   --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --content: 1160px;
+}
+
+ .oxanium {
+  font-family: "Oxanium", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
 }
 
 *,
@@ -281,6 +288,7 @@ p {
   font-weight: 780;
   letter-spacing: -0.085em;
   line-height: 0.96;
+  font-family: "oxanium";
 }
 
 .accent-text {
@@ -462,6 +470,7 @@ p {
   font-size: clamp(2rem, 4vw, 3.2rem);
   letter-spacing: -0.06em;
   line-height: 1.12;
+  font-family: "oxanium";
 }
 
 .section-note {
@@ -865,6 +874,7 @@ p {
   margin-bottom: 0.45rem;
   font-size: 1.7rem;
   letter-spacing: -0.04em;
+  font-family: "oxanium";
 }
 
 .sources-heading > p:last-child {
